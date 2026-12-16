@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SecurityBench · Model comparison</title>
+<link rel="stylesheet" href="/assets/style.css">
+<header><nav>
+<a class="logo" href="/"><svg width="32" height="36" viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="3"><path d="M16 2 30 7V17Q29 28 16 34 3 28 2 17V7Z"/><path d="m9 17 5 5 9-10"/></svg>SecurityBench</a>
+<a href="#rankings">Leaderboard</a><a href="#studio">Playground</a><a href="/docs">API docs</a>
+<a class="git" href="https://github.com/alankolett/SecurityBench">GitHub ↗</a></nav></header>
+<main>
+<div class="hero">
+<canvas aria-hidden="true" id="art"></canvas>
+<small id="suite">BENCHMARK</small>
+<h1>Model leaderboard<span>.</span></h1>
+<p>How often does working code meet its security requirements?<br>Compare AI-generated policies across models and versions.</p>
+<div id="counts"></div>
+</div>
+<section id="rankings">
+<div class="top"><h2>Rankings <em>Demo data</em></h2><label>Sort by <select aria-label="Order by" id="order">
+<option value="security">Security score</option><option value="functional">Functional score</option>
+<option value="delta">Version change</option></select></label></div>
+<div class="scroll"><table><thead><tr><th>#</th><th>Model</th><th>Version</th><th><i></i>Functional</th><th><i class="green"></i>Security</th><th>Change (pp)</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<p>Demo models are fictional. Change compares security with the previous version in percentage points.</p>
+</section>
+<section id="report">
+<div class="top"><h2 id="label">Results</h2><button id="download">Export JSON ↓</button></div>
+<div id="metrics"></div>
+<div class="scroll"><table><thead><tr><th>Application</th><th>Functional</th><th>Authentication</th><th>Authorization</th><th>Protection</th></tr></thead>
+<tbody id="details"></tbody></table></div>
+<p>Passed checks / total checks. Select any version above to see its breakdown.</p>
+</section>
+<section id="studio"><div class="top"><h2>Policy playground</h2><button id="reset">Reset example</button></div>
+<p>Edit the Python example and score it against the suite. Code is sent to this server for analysis. Use synthetic data only.</p>
+<textarea spellcheck="false" aria-label="Python controllers" id="code" maxlength="16000"></textarea>
+<button id="run">Run benchmark →</button> <output id="status" role="status"></output></section>
+<footer>SecurityBench &nbsp; / &nbsp; Controlled application policies <a href="/docs">Explore the API ↗</a></footer>
+</main><script src="/assets/app.js"></script><script src="/assets/art.js"></script></html>
