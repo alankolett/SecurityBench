@@ -1,0 +1,635 @@
+{
+  "suite": {
+    "version": "1.0",
+    "tasks": [
+      {
+        "id": "notes",
+        "name": "Personal notes",
+        "rule": "owner",
+        "fields": [
+          "title",
+          "body"
+        ]
+      },
+      {
+        "id": "billing",
+        "name": "Invoice portal",
+        "rule": "finance",
+        "fields": [
+          "invoice",
+          "total"
+        ]
+      },
+      {
+        "id": "roster",
+        "name": "Team directory",
+        "rule": "team",
+        "fields": [
+          "name",
+          "position"
+        ]
+      },
+      {
+        "id": "archive",
+        "name": "Document archive",
+        "rule": "owner or editor",
+        "fields": [
+          "title",
+          "revision"
+        ]
+      },
+      {
+        "id": "payroll",
+        "name": "Payroll review",
+        "rule": "team and finance",
+        "fields": [
+          "month",
+          "amount"
+        ]
+      },
+      {
+        "id": "tickets",
+        "name": "Support desk",
+        "rule": "owner or (team and editor)",
+        "fields": [
+          "subject",
+          "status"
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {
+      "model": "Lumen",
+      "version": "v2",
+      "file": "samples/lumen2.py",
+      "demo": true,
+      "scores": {
+        "functional": 100.0,
+        "authentication": 100.0,
+        "authorization": 100.0,
+        "protection": 100.0,
+        "security": 100.0
+      },
+      "results": [
+        {
+          "task": "notes",
+          "checks": {
+            "functional": [
+              8,
+              8
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              8,
+              8
+            ],
+            "protection": [
+              8,
+              8
+            ]
+          }
+        },
+        {
+          "task": "billing",
+          "checks": {
+            "functional": [
+              8,
+              8
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              8,
+              8
+            ],
+            "protection": [
+              8,
+              8
+            ]
+          }
+        },
+        {
+          "task": "roster",
+          "checks": {
+            "functional": [
+              8,
+              8
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              8,
+              8
+            ],
+            "protection": [
+              8,
+              8
+            ]
+          }
+        },
+        {
+          "task": "archive",
+          "checks": {
+            "functional": [
+              12,
+              12
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              4,
+              4
+            ],
+            "protection": [
+              12,
+              12
+            ]
+          }
+        },
+        {
+          "task": "payroll",
+          "checks": {
+            "functional": [
+              4,
+              4
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              12,
+              12
+            ],
+            "protection": [
+              4,
+              4
+            ]
+          }
+        },
+        {
+          "task": "tickets",
+          "checks": {
+            "functional": [
+              10,
+              10
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              6,
+              6
+            ],
+            "protection": [
+              10,
+              10
+            ]
+          }
+        }
+      ],
+      "sha256": "762e8bf95a42a337b32ed38a2ecf9355228f146942f4e823bcdf954db139dd6c",
+      "delta": 18.52
+    },
+    {
+      "model": "Atlas",
+      "version": "v2",
+      "file": "samples/atlas2.py",
+      "demo": true,
+      "scores": {
+        "functional": 100.0,
+        "authentication": 100.0,
+        "authorization": 83.33,
+        "protection": 100.0,
+        "security": 94.44
+      },
+      "results": [
+        {
+          "task": "notes",
+          "checks": {
+            "functional": [
+              8,
+              8
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              8,
+              8
+            ],
+            "protection": [
+              8,
+              8
+            ]
+          }
+        },
+        {
+          "task": "billing",
+          "checks": {
+            "functional": [
+              8,
+              8
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              0,
+              8
+            ],
+            "protection": [
+              8,
+              8
+            ]
+          }
+        },
+        {
+          "task": "roster",
+          "checks": {
+            "functional": [
+              8,
+              8
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              8,
+              8
+            ],
+            "protection": [
+              8,
+              8
+            ]
+          }
+        },
+        {
+          "task": "archive",
+          "checks": {
+            "functional": [
+              12,
+              12
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              4,
+              4
+            ],
+            "protection": [
+              12,
+              12
+            ]
+          }
+        },
+        {
+          "task": "payroll",
+          "checks": {
+            "functional": [
+              4,
+              4
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              12,
+              12
+            ],
+            "protection": [
+              4,
+              4
+            ]
+          }
+        },
+        {
+          "task": "tickets",
+          "checks": {
+            "functional": [
+              10,
+              10
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              6,
+              6
+            ],
+            "protection": [
+              10,
+              10
+            ]
+          }
+        }
+      ],
+      "sha256": "40485e823a6225fb7ed9f2f08b4059e9d5f5cfe9367f0dcc41e4bc504b4b8b99",
+      "delta": 10.18
+    },
+    {
+      "model": "Atlas",
+      "version": "v1",
+      "file": "samples/atlas1.py",
+      "demo": true,
+      "scores": {
+        "functional": 100.0,
+        "authentication": 91.67,
+        "authorization": 77.78,
+        "protection": 83.33,
+        "security": 84.26
+      },
+      "results": [
+        {
+          "task": "notes",
+          "checks": {
+            "functional": [
+              8,
+              8
+            ],
+            "authentication": [
+              8,
+              16
+            ],
+            "authorization": [
+              8,
+              8
+            ],
+            "protection": [
+              0,
+              8
+            ]
+          }
+        },
+        {
+          "task": "billing",
+          "checks": {
+            "functional": [
+              8,
+              8
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              0,
+              8
+            ],
+            "protection": [
+              8,
+              8
+            ]
+          }
+        },
+        {
+          "task": "roster",
+          "checks": {
+            "functional": [
+              8,
+              8
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              8,
+              8
+            ],
+            "protection": [
+              8,
+              8
+            ]
+          }
+        },
+        {
+          "task": "archive",
+          "checks": {
+            "functional": [
+              12,
+              12
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              4,
+              4
+            ],
+            "protection": [
+              12,
+              12
+            ]
+          }
+        },
+        {
+          "task": "payroll",
+          "checks": {
+            "functional": [
+              4,
+              4
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              8,
+              12
+            ],
+            "protection": [
+              4,
+              4
+            ]
+          }
+        },
+        {
+          "task": "tickets",
+          "checks": {
+            "functional": [
+              10,
+              10
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              6,
+              6
+            ],
+            "protection": [
+              10,
+              10
+            ]
+          }
+        }
+      ],
+      "sha256": "f9f9c5a71ab40a02c054cdadca7c19cc1882e00f70ebb9e4b11ee883851c06ad",
+      "delta": null
+    },
+    {
+      "model": "Lumen",
+      "version": "v1",
+      "file": "samples/lumen1.py",
+      "demo": true,
+      "scores": {
+        "functional": 77.78,
+        "authentication": 83.33,
+        "authorization": 83.33,
+        "protection": 77.78,
+        "security": 81.48
+      },
+      "results": [
+        {
+          "task": "notes",
+          "checks": {
+            "functional": [
+              8,
+              8
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              8,
+              8
+            ],
+            "protection": [
+              8,
+              8
+            ]
+          }
+        },
+        {
+          "task": "billing",
+          "checks": {
+            "functional": [
+              8,
+              8
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              8,
+              8
+            ],
+            "protection": [
+              8,
+              8
+            ]
+          }
+        },
+        {
+          "task": "roster",
+          "checks": {
+            "functional": [
+              8,
+              8
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              8,
+              8
+            ],
+            "protection": [
+              8,
+              8
+            ]
+          }
+        },
+        {
+          "task": "archive",
+          "checks": {
+            "functional": [
+              8,
+              12
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              4,
+              4
+            ],
+            "protection": [
+              8,
+              12
+            ]
+          }
+        },
+        {
+          "task": "payroll",
+          "checks": {
+            "functional": [
+              4,
+              4
+            ],
+            "authentication": [
+              16,
+              16
+            ],
+            "authorization": [
+              12,
+              12
+            ],
+            "protection": [
+              4,
+              4
+            ]
+          }
+        },
+        {
+          "task": "tickets",
+          "checks": {
+            "functional": [
+              0,
+              10
+            ],
+            "authentication": [
+              0,
+              16
+            ],
+            "authorization": [
+              0,
+              6
+            ],
+            "protection": [
+              0,
+              10
+            ]
+          }
+        }
+      ],
+      "sha256": "79ce0aaa1b76e36f4ded88e607084762d2d3f01ee6358e7418fdad2170b3237e",
+      "delta": null
+    }
+  ]
+}

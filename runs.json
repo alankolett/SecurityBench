@@ -1,0 +1,26 @@
+[
+  {
+    "model": "Atlas",
+    "version": "v1",
+    "file": "samples/atlas1.py",
+    "demo": true
+  },
+  {
+    "model": "Atlas",
+    "version": "v2",
+    "file": "samples/atlas2.py",
+    "demo": true
+  },
+  {
+    "model": "Lumen",
+    "version": "v1",
+    "file": "samples/lumen1.py",
+    "demo": true
+  },
+  {
+    "model": "Lumen",
+    "version": "v2",
+    "file": "samples/lumen2.py",
+    "demo": true
+  }
+]

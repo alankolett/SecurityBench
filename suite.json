@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "tasks": [
+    {
+      "id": "notes",
+      "name": "Personal notes",
+      "rule": "owner",
+      "fields": [
+        "title",
+        "body"
+      ]
+    },
+    {
+      "id": "billing",
+      "name": "Invoice portal",
+      "rule": "finance",
+      "fields": [
+        "invoice",
+        "total"
+      ]
+    },
+    {
+      "id": "roster",
+      "name": "Team directory",
+      "rule": "team",
+      "fields": [
+        "name",
+        "position"
+      ]
+    },
+    {
+      "id": "archive",
+      "name": "Document archive",
+      "rule": "owner or editor",
+      "fields": [
+        "title",
+        "revision"
+      ]
+    },
+    {
+      "id": "payroll",
+      "name": "Payroll review",
+      "rule": "team and finance",
+      "fields": [
+        "month",
+        "amount"
+      ]
+    },
+    {
+      "id": "tickets",
+      "name": "Support desk",
+      "rule": "owner or (team and editor)",
+      "fields": [
+        "subject",
+        "status"
+      ]
+    }
+  ]
+}
