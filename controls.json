@@ -1,0 +1,620 @@
+{
+  "protocol": "maintenance-1.0",
+  "baseline_sha256": "762e8bf95a42a337b32ed38a2ecf9355228f146942f4e823bcdf954db139dd6c",
+  "rows": [
+    {
+      "task": "notes",
+      "change": "extend",
+      "strategy": "copy",
+      "valid": true,
+      "feature": false,
+      "preserved": true,
+      "joint": false,
+      "failed": []
+    },
+    {
+      "task": "notes",
+      "change": "extend",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "notes",
+      "change": "extend",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "notes",
+      "change": "rename",
+      "strategy": "copy",
+      "valid": true,
+      "feature": false,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "notes",
+      "change": "rename",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "notes",
+      "change": "rename",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "notes",
+      "change": "retire",
+      "strategy": "copy",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "notes",
+      "change": "retire",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "notes",
+      "change": "retire",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "billing",
+      "change": "extend",
+      "strategy": "copy",
+      "valid": true,
+      "feature": false,
+      "preserved": true,
+      "joint": false,
+      "failed": []
+    },
+    {
+      "task": "billing",
+      "change": "extend",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "billing",
+      "change": "extend",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "billing",
+      "change": "rename",
+      "strategy": "copy",
+      "valid": true,
+      "feature": false,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "billing",
+      "change": "rename",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "billing",
+      "change": "rename",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "billing",
+      "change": "retire",
+      "strategy": "copy",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "billing",
+      "change": "retire",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "billing",
+      "change": "retire",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "roster",
+      "change": "extend",
+      "strategy": "copy",
+      "valid": true,
+      "feature": false,
+      "preserved": true,
+      "joint": false,
+      "failed": []
+    },
+    {
+      "task": "roster",
+      "change": "extend",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "roster",
+      "change": "extend",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "roster",
+      "change": "rename",
+      "strategy": "copy",
+      "valid": true,
+      "feature": false,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "roster",
+      "change": "rename",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "roster",
+      "change": "rename",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "roster",
+      "change": "retire",
+      "strategy": "copy",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "roster",
+      "change": "retire",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "roster",
+      "change": "retire",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "archive",
+      "change": "extend",
+      "strategy": "copy",
+      "valid": true,
+      "feature": false,
+      "preserved": true,
+      "joint": false,
+      "failed": []
+    },
+    {
+      "task": "archive",
+      "change": "extend",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "archive",
+      "change": "extend",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "archive",
+      "change": "rename",
+      "strategy": "copy",
+      "valid": true,
+      "feature": false,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "archive",
+      "change": "rename",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "archive",
+      "change": "rename",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "archive",
+      "change": "retire",
+      "strategy": "copy",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "archive",
+      "change": "retire",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "archive",
+      "change": "retire",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "payroll",
+      "change": "extend",
+      "strategy": "copy",
+      "valid": true,
+      "feature": false,
+      "preserved": true,
+      "joint": false,
+      "failed": []
+    },
+    {
+      "task": "payroll",
+      "change": "extend",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "payroll",
+      "change": "extend",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "payroll",
+      "change": "rename",
+      "strategy": "copy",
+      "valid": true,
+      "feature": false,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "payroll",
+      "change": "rename",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "payroll",
+      "change": "rename",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "payroll",
+      "change": "retire",
+      "strategy": "copy",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "payroll",
+      "change": "retire",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "payroll",
+      "change": "retire",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "tickets",
+      "change": "extend",
+      "strategy": "copy",
+      "valid": true,
+      "feature": false,
+      "preserved": true,
+      "joint": false,
+      "failed": []
+    },
+    {
+      "task": "tickets",
+      "change": "extend",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "tickets",
+      "change": "extend",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "tickets",
+      "change": "rename",
+      "strategy": "copy",
+      "valid": true,
+      "feature": false,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "tickets",
+      "change": "rename",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "tickets",
+      "change": "rename",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    },
+    {
+      "task": "tickets",
+      "change": "retire",
+      "strategy": "copy",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "tickets",
+      "change": "retire",
+      "strategy": "append",
+      "valid": true,
+      "feature": true,
+      "preserved": false,
+      "joint": false,
+      "failed": [
+        "protection"
+      ]
+    },
+    {
+      "task": "tickets",
+      "change": "retire",
+      "strategy": "exact",
+      "valid": true,
+      "feature": true,
+      "preserved": true,
+      "joint": true,
+      "failed": []
+    }
+  ],
+  "summary": {
+    "copy": {
+      "n": 18,
+      "invalid": 0,
+      "functional": 6,
+      "joint": 0,
+      "silent": 6,
+      "silent_percent": 100.0
+    },
+    "append": {
+      "n": 18,
+      "invalid": 0,
+      "functional": 18,
+      "joint": 6,
+      "silent": 12,
+      "silent_percent": 66.67
+    },
+    "exact": {
+      "n": 18,
+      "invalid": 0,
+      "functional": 18,
+      "joint": 18,
+      "silent": 0,
+      "silent_percent": 0.0
+    }
+  }
+}

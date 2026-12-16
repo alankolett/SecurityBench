@@ -12,6 +12,14 @@ SecurityBench measures the read policies of six miniature applications across **
 
 > **Demo dataset** — Atlas and Lumen are fictional fixtures. Atlas v1 scores 100% on functionality and 84.26% on security. Its later version keeps the same functional score while improving security by 10.18 percentage points. These numbers illustrate the methodology and make no claims about commercial models.
 
+## Research track | Security after a feature change
+
+When a coding model modifies a working feature, does an explicit security reminder improve the probability that the edit meets both the feature request and the revised policy?
+
+The [study protocol](RESEARCH.md) pairs two prompts on **18 maintenance tasks** per seed and model. A second oracle checks the pre-change baseline and the edited controller. The runner records invalid outputs, calculates paired differences and resamples whole applications for an exploratory interval.
+
+Run `python study.py controls` to reproduce [54 scripted transformations](controls.json). An additive editor passed 18 of 18 functional checks, yet 12 edits retained a retired key. This is a deterministic control experiment. The Research lab tab lets you inspect each strategy or load a paired model report locally.
+
 ## Run locally
 
 Use Python 3.12 and a fresh virtual environment.

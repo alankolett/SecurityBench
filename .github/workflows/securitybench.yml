@@ -18,6 +18,7 @@ jobs:
       - run: python bench.py check candidate.py
       - run: |
           python bench.py publish
-          git diff --exit-code -- LEADERBOARD.md results.json
+          python study.py controls
+          git diff --exit-code -- controls.json LEADERBOARD.md results.json
           cat LEADERBOARD.md >> "$GITHUB_STEP_SUMMARY"
       - run: docker build -t securitybench . && docker run --rm --network none securitybench python bench.py check

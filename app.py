@@ -23,6 +23,11 @@ def leaderboard():
     return board()
 
 
+@app.get("/api/controls")
+def controls():
+    return FileResponse(ROOT / "controls.json")
+
+
 @app.get("/api/candidate")
 def candidate():
     return {"source": read(ROOT / "candidate.py")}

@@ -1,5 +1,6 @@
 *
 !requirements.txt
+!controls.json
 !bench.py
 !candidate.py
 !app.py
